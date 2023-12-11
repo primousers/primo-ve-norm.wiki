@@ -9,5 +9,8 @@ This page aims to pull together useful resources on Discovery Import Profile Nor
 [Zhao, Yanan & Murray, Craig. (2023). Primo VE - Configuring Normalisation Rules for External Resources (DC, XML). ANZREG Conference 2023.](https://www.youtube.com/watch?v=iMep6ovs6Tg)
 
 ## Ex Libris Documentation
-* [Go VE - Become an Expert Import External Generic XML Data Sources](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/Go_VE/Getting_Started_with_Go_VE/Go_VE_Webinars_and_Training/020Go_VE_-_Become_an_Expert_Series/Import_External_Generic_XML_Data_Sources)
+[Go VE - Become an Expert Import External Generic XML Data Sources](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/Go_VE/Getting_Started_with_Go_VE/Go_VE_Webinars_and_Training/020Go_VE_-_Become_an_Expert_Series/Import_External_Generic_XML_Data_Sources)
+
+[Loading Records from External Sources into Primo VE](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/020Primo_VE/Primo_VE_(English)/100Loading_Records_from_External_Sources_into_Primo_VE)
+
 
