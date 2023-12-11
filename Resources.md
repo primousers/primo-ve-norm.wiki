@@ -1,4 +1,4 @@
-## Community Presentations
+## Community Resources
 * [Griffith, Jason. (June 14, 2021). Creating a Discovery Import Profile for Generic XML Source Records in Alma. eBug Annual Conference 2021.](https://documents.el-una.org/id/eprint/2033/1/eBUG2021_JasonGriffith_Creating%20a%20Discovery%20Import%20Profile%20for%20Generic%20XML.pdf)
 * [Siegel, Timothy. (2022). Importing and Normalizing Institutional Repositories for Use in Primo VE. 2022 Southern Miss Institutional Repository Conference.](https://aquila.usm.edu/cgi/viewcontent.cgi?article=1106&context=smirc)
 * [Zhao, Yanan & Murray, Craig. (2023). Primo VE - Configuring Normalisation Rules for External Resources (DC, XML). ANZREG Conference 2023.] (https://www.youtube.com/watch?v=iMep6ovs6Tg)
