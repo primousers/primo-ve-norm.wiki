@@ -1,4 +1,4 @@
-#Primo VE Discovery Import Profile Norm Rule Community Hub. 
+# Primo VE Discovery Import Profile Norm Rule Community Hub. 
 
 This Wiki is a community resource maintained by volunteer members of the [ELUNA Primo Working Group](https://el-una.org/leadership/working-groups/primo/).
 
