@@ -1,0 +1,6 @@
+## Community Presentations
+* [Siegel, Timothy. (2022). Importing and Normalizing Institutional Repositories for Use in Primo VE. 2022 Southern Miss Institutional Repository Conference.](https://aquila.usm.edu/cgi/viewcontent.cgi?article=1106&context=smirc)
+* [Griffith, Jason. (June 14, 2021). Creating a Discovery Import Profile for Generic XML Source Records in Alma. eBug Annual Conference 2021.](https://documents.el-una.org/id/eprint/2033/1/eBUG2021_JasonGriffith_Creating%20a%20Discovery%20Import%20Profile%20for%20Generic%20XML.pdf)
+## Ex Libris Documentation
+* [Go VE - Become an Expert Import External Generic XML Data Sources](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/Go_VE/Getting_Started_with_Go_VE/Go_VE_Webinars_and_Training/020Go_VE_-_Become_an_Expert_Series/Import_External_Generic_XML_Data_Sources)
+* 
