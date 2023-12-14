@@ -13,4 +13,8 @@ This page aims to pull together useful resources on Discovery Import Profile Nor
 
 [Loading Records from External Sources into Primo VE](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/020Primo_VE/Primo_VE_(English)/100Loading_Records_from_External_Sources_into_Primo_VE)
 * [Configuring Normalization Rules for External Resources (Primo VE)](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/020Primo_VE/Primo_VE_(English)/100Loading_Records_from_External_Sources_into_Primo_VE/Configuring_Normalization_Rules_for_External_Resources_(Primo_VE))
-    * This page provides an overview of [how to create norm rules (DC and generic XML)](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/020Primo_VE/Primo_VE_(English)/100Loading_Records_from_External_Sources_into_Primo_VE/Configuring_Normalization_Rules_for_External_Resources_(Primo_VE)#Creating_Normalization_Rules). It also provides examples.
+    * This page provides an overview of [how to create norm rules (DC and generic XML)] https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/020Primo_VE/Primo_VE_(English)/100Loading_Records_from_External_Sources_into_Primo_VE/Configuring_Normalization_Rules_for_External_Resources_(Primo_VE)#Creating_Normalization_Rules). It also provides examples.
+
+[Generic XML Normalization Rules and XPath Tips](https://knowledge.exlibrisgroup.com/Alma/Community_Knowledge/Generic_XML_Normalization_Rules_and_XPath_Tips) by Joan Kolarik
+
+[Normalization Rules for Dublin Core Records](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/Metadata_Management/016Working_with_Rules/020Working_with_Normalization_Rules#Normalization_Rules_for_Dublin_Core_Records) - XSL indication and normalization rules
