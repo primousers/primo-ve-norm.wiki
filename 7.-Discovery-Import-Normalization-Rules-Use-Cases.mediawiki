@@ -1,8 +1,8 @@
 {| class="wikitable" 
 |-
-! **Use Case**
-! **Rule**
-! **Notes/Issues**
+! Use Case
+! Rule
+! Notes/Issues
 |-
 | The dc: date field has multiple values (dc:date accepted, dc:date issued, dc:date created etc.). The norm rule shouldignores non-system generated dc:date values.
 | Remove System Generated dc:date values
