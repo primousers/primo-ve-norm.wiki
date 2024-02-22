@@ -1,0 +1,13 @@
+\begin{table}[]
+\begin{tabular}{|l|l|l|}
+\hline
+**Use Case**                                                                                                                                                      & **Rule**                               & **Notes/Issues**                                                                                                 \\ \hline
+The dc: date field has multiple values (dc:date accepted, dc:date issued, dc:date created etc.). The norm rule shouldignores non-system generated dc:date values. & Remove System Generated dc:date values & OAI cannot read the second level of qualified dublin core and collapses this up Needs full MODS support for this \\ \hline
+A field (like abstract) contains too many words. The norm rule should extract the first 50 words from the field.                                                  & Limit a field to the first 50 words    &                                                                                                                  \\ \hline
+                                                                                                                                                                  &                                        &                                                                                                                  \\ \hline
+                                                                                                                                                                  &                                        &                                                                                                                  \\ \hline
+                                                                                                                                                                  &                                        &                                                                                                                  \\ \hline
+                                                                                                                                                                  &                                        &                                                                                                                  \\ \hline
+                                                                                                                                                                  &                                        &                                                                                                                  \\ \hline
+\end{tabular}
+\end{table}
