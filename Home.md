@@ -1,6 +1,6 @@
 Welcome to the primo-ve-norm wiki!
 
-This Wiki is a community resource maintained by volunteer members of the [ELUNA Primo Working Group](https://el-una.org/leadership/working-groups/primo/).
+This Wiki is a community resource (work-in-progress) maintained by volunteer members of the [ELUNA Primo Working Group](https://el-una.org/leadership/working-groups/primo/).
 
 It is a community hub for resources and examples of Primo VE Discovery Import Profile Norm rules.
 
